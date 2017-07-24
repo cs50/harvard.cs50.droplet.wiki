@@ -1,8 +1,8 @@
 Required, then we can ship to real users (target: July 24, 2017):
-1. [ ] https://github.com/cs50/harvard.cs50.droplet/issues/55
-1. [ ] https://github.com/cs50/harvard.cs50.droplet/issues/53
-1. [ ] https://github.com/cs50/harvard.cs50.droplet/issues/56
-1. [ ] https://github.com/cs50/harvard.cs50.droplet/issues/57
+1. [x] https://github.com/cs50/harvard.cs50.droplet/issues/55
+1. [x] https://github.com/cs50/harvard.cs50.droplet/issues/53
+1. [x] https://github.com/cs50/harvard.cs50.droplet/issues/56
+1. [x] https://github.com/cs50/harvard.cs50.droplet/issues/57
 ***
 Target: August 11, 2017
 1. [ ] https://github.com/cs50/harvard.cs50.droplet/issues/59
