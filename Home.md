@@ -9,7 +9,7 @@ Target: August 11, 2017
 1. [x] https://github.com/cs50/harvard.cs50.droplet/issues/60
 1. [ ] https://github.com/cs50/harvard.cs50.droplet/issues/59 -- Button placed back there but need glyphs
 1. [x] https://github.com/cs50/harvard.cs50.droplet/issues/47
-1. [ ] https://github.com/cs50/harvard.cs50.droplet/issues/48
+1. [x] https://github.com/cs50/harvard.cs50.droplet/issues/48
 1. [ ] https://github.com/cs50/harvard.cs50.droplet/issues/52
 1. [ ] https://github.com/cs50/harvard.cs50.droplet/issues/50
 1. [ ] https://github.com/cs50/harvard.cs50.droplet/issues/35
