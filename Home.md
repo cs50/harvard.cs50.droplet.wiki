@@ -13,7 +13,7 @@ Target: August 11, 2017
 1. [ ] https://github.com/cs50/harvard.cs50.droplet/issues/52
 1. [ ] https://github.com/cs50/harvard.cs50.droplet/issues/50
 1. [x] https://github.com/cs50/harvard.cs50.droplet/issues/35
-1. [ ] https://github.com/cs50/harvard.cs50.droplet/issues/49
+1. [x] https://github.com/cs50/harvard.cs50.droplet/issues/49
 1. [ ] https://github.com/cs50/harvard.cs50.droplet/issues/58
 1. [ ] https://github.com/cs50/harvard.cs50.droplet/issues/54
 1. [ ] https://github.com/cs50/harvard.cs50.droplet/issues/39
