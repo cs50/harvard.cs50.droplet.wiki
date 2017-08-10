@@ -7,7 +7,7 @@ Required, then we can ship to real users (target: July 31, 2017):
 ***
 Target: August 11, 2017
 1. [x] https://github.com/cs50/harvard.cs50.droplet/issues/60
-1. [ ] (BLOCKED) https://github.com/cs50/harvard.cs50.droplet/issues/59 -- Button placed back there but need glyphs
+1. [ ] https://github.com/cs50/harvard.cs50.droplet/issues/59
 1. [x] https://github.com/cs50/harvard.cs50.droplet/issues/47
 1. [x] https://github.com/cs50/harvard.cs50.droplet/issues/48
 1. [ ] https://github.com/cs50/harvard.cs50.droplet/issues/52
