@@ -17,7 +17,7 @@ Target: August 11, 2017
 1. [ ] https://github.com/cs50/harvard.cs50.droplet/issues/58
 1. [ ] (BLOCKED) https://github.com/cs50/harvard.cs50.droplet/issues/54 -- Should be fixed in master already, waiting on prod tests
 1. [x] https://github.com/cs50/harvard.cs50.droplet/issues/39
-1. [x] (BLOCKED) https://github.com/cs50/harvard.cs50.droplet/issues/46
+1. [x] https://github.com/cs50/harvard.cs50.droplet/issues/46
 ***
 1. [ ] https://github.com/cs50/harvard.cs50.droplet/issues/8
 1. [ ] https://github.com/cs50/harvard.cs50.droplet/issues/2
