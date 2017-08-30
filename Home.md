@@ -1,5 +1,5 @@
 - [ ] https://github.com/cs50/harvard.cs50.droplet/issues/55
-- [ ] https://github.com/cs50/harvard.cs50.droplet/issues/74
+- [x] https://github.com/cs50/harvard.cs50.droplet/issues/74
 - [ ] https://github.com/cs50/harvard.cs50.droplet/issues/73
 - [ ] https://github.com/cs50/harvard.cs50.droplet/issues/69
 - [ ] https://github.com/cs50/harvard.cs50.droplet/issues/65
