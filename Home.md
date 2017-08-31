@@ -1,7 +1,7 @@
 - [ ] https://github.com/cs50/harvard.cs50.droplet/issues/55 (BLOCKED -- CNR)
 - [x] https://github.com/cs50/harvard.cs50.droplet/issues/74
 - [x] https://github.com/cs50/harvard.cs50.droplet/issues/73
-- [ ] https://github.com/cs50/harvard.cs50.droplet/issues/69 (BLOCKED -- CNR)
+- [x] https://github.com/cs50/harvard.cs50.droplet/issues/69
 - [x] https://github.com/cs50/harvard.cs50.droplet/issues/65
 - [ ] https://github.com/cs50/harvard.cs50.droplet/issues/64
 ---
