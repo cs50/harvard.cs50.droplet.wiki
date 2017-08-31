@@ -3,7 +3,7 @@
 - [x] https://github.com/cs50/harvard.cs50.droplet/issues/73
 - [x] https://github.com/cs50/harvard.cs50.droplet/issues/69
 - [x] https://github.com/cs50/harvard.cs50.droplet/issues/65
-- [ ] https://github.com/cs50/harvard.cs50.droplet/issues/64
+- [x] https://github.com/cs50/harvard.cs50.droplet/issues/64
 ---
 
 - [ ] https://github.com/cs50/harvard.cs50.droplet/issues/76
